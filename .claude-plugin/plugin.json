@@ -1,0 +1,32 @@
+{
+  "name": "cineflow",
+  "displayName": "CineFlow",
+  "version": "1.0.0",
+  "description": "Plan film and video productions in CineFlow from a conversation: scenes, shots, shoot days and the schedule, call sheets, cast, crew, gear, the script breakdown and tasks. Connects to your CineFlow account through CineFlow's own server.",
+  "author": {
+    "name": "CineFlow",
+    "email": "support@cineflow.cloud",
+    "url": "https://cineflow.cloud"
+  },
+  "homepage": "https://cineflow.cloud",
+  "license": "MIT",
+  "keywords": [
+    "film",
+    "video",
+    "filmmaking",
+    "film production",
+    "production planning",
+    "shot list",
+    "shooting schedule",
+    "call sheet",
+    "script breakdown",
+    "cast",
+    "crew",
+    "gear"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://help.cineflow.cloud/guides/connect-ai-assistants/",
+  "supportUrl": "https://cineflow.cloud/support",
+  "privacyPolicyUrl": "https://cineflow.cloud/privacy",
+  "termsOfServiceUrl": "https://cineflow.cloud/terms"
+}
