@@ -1,7 +1,7 @@
 {
   "name": "cineflow",
   "displayName": "CineFlow",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Plan film and video productions in CineFlow from a conversation: scenes, shots, shoot days and the schedule, call sheets, cast, crew, gear, the script breakdown and tasks. Connects to your CineFlow account through CineFlow's own server.",
   "author": {
     "name": "CineFlow",

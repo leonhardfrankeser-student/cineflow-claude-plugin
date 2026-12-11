@@ -9,9 +9,9 @@ CineFlow is a production planning app for film and video teams. The CineFlow too
 
 ## Connecting
 
-The tools come from CineFlow's server at `https://mcp.cineflow.cloud/mcp`. The first time, the user signs in with their CineFlow account in the browser page that opens and presses **Approve**. There is no key or token to copy. Someone without a CineFlow account can create one on that same sign in page.
+The tools come from CineFlow's own server, which this plugin connects to. The first time, the user signs in with their CineFlow account in the browser page that opens and presses **Approve**. There is nothing to copy or paste. Someone without a CineFlow account can create one on that same sign in page.
 
-If no CineFlow tool is available, tell the user to connect CineFlow: on claude.ai and in the desktop and mobile apps it is under **Connectors** on this plugin's page (or **Settings**, **Connectors**); in Claude Code, run `/mcp` and choose the CineFlow server to sign in.
+If no CineFlow tool is available, tell the user to connect CineFlow from **Connectors** on this plugin's page in Claude.
 
 ## What the plan allows
 
@@ -27,7 +27,7 @@ The plan of the CineFlow account that signed in decides what works. Say this pla
 - On **Pro**, every read works and every change is refused with a message that changing data through an AI assistant is part of Studio. Nothing is changed.
 - On **Studio**, reads and changes both work. Accounts on an older plan (Solo, Team or Ultra) or on Enterprise can also read and change.
 
-When a tool refuses because of the plan, pass on CineFlow's message as it was given, do not retry, and point the user to `https://cineflow.cloud/pricing` if they want to compare plans. When a call answers that CineFlow could not check the plan right now, that is a temporary problem, not a plan limit: suggest trying again shortly.
+When a tool refuses because of the plan, pass on CineFlow's message as it was given, do not retry, and point the user to the pricing page on CineFlow's website if they want to compare plans. When a call answers that CineFlow could not check the plan right now, that is a temporary problem, not a plan limit: suggest trying again shortly.
 
 To answer "which CineFlow account am I connected as?" or "what can I do on my plan?", call `cineflow.whoami`. It works on every plan.
 
@@ -65,4 +65,4 @@ When the user asks for something CineFlow cannot do, you may offer to tell CineF
 - The script breakdown and the task list: the **script-breakdown-and-tasks** skill.
 - Documents, whiteboards, diagrams and slides: `cineflow.documents.list` and `cineflow.documents.folders.list` list them; for a whiteboard, diagram or slides document, `cineflow.canvas.describe` gives its structure and `cineflow.canvas.get` reads the text on it. The content of other document types cannot be read through these tools.
 
-Help for people: `https://help.cineflow.cloud/guides/connect-ai-assistants/`.
+Help for people: the CineFlow help centre, under Connect AI assistants.

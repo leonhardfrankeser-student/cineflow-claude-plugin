@@ -16,7 +16,7 @@ Contact details are personal data. Show them when the user asks for them; do not
 
 ### Add or update (Studio)
 
-- **Cast**: `cineflow.people.cast.create` needs a `character_name`, unique within the production, and takes the actor, agent, union status, email, phone, notes, deal memo and rate. `cineflow.people.cast.update` changes those for one `cast_id`.
+- **Cast**: `cineflow.people.cast.create` needs a `character_name`, unique within the production, and takes the actor, agent, union status, contact details, notes, deal memo and rate. `cineflow.people.cast.update` changes those for one `cast_id`.
 - **Crew**: `cineflow.people.crew.create` needs a `name` and takes a role, a status (`pending`, `confirmed` or `declined`), contact details, notes, deal memo and rate. CineFlow also sets up the new crew member's availability for each shoot day, as the app does. `cineflow.people.crew.update` changes one `crew_id`.
 
 Check `cineflow.people.list` first so the same person is not added twice. Nobody can be archived or removed through these tools; that is done in the CineFlow app.
@@ -25,11 +25,11 @@ Check `cineflow.people.list` first so the same person is not added twice. Nobody
 
 - `cineflow.gear.list` returns a production's gear list and the gear requirements attached to its scenes and shots.
 - `cineflow.gear.packages.list` returns the account's own reusable gear packages and their items.
-- `cineflow.gear.catalog.search` searches CineFlow's shared gear catalogue by brand, model or name, with power, weight and other specs. Use it to answer "how much does this weigh" or "what does this draw" before adding an item.
+- The gear catalogue search tool (its name ends in `catalog` then `search`) searches CineFlow's shared gear catalogue by brand, model or name, with power, weight and other specs. Use it to answer "how much does this weigh" or "what does this draw" before adding an item.
 
 ### Add or update (Studio)
 
-- `cineflow.gear.create` adds one item to the production's gear list, with a category, a status (`needed`, `confirmed` or `missing`), an urgency (`low`, `medium`, `high` or `critical`), a quantity, notes, ownership, a collection address and pick up and drop off dates in `YYYY-MM-DD` form.
+- `cineflow.gear.create` adds one item to the production's gear list, with a category, a status (`needed`, `confirmed` or `missing`), an urgency (`low`, `medium`, `high` or `critical`), a quantity, notes, ownership, where to collect it, and collection and return dates in `YYYY-MM-DD` form.
 - `cineflow.gear.update` changes one item by its `equipment_id`.
 
 A gear package cannot be applied to a production through these tools. To add several items, list them, confirm once, and add them one call each.
