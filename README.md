@@ -50,6 +50,10 @@ It cannot delete anything, archive anyone, change sharing, billing or permission
 
 The plugin sends data to one place only: CineFlow's server at `mcp.cineflow.cloud`, operated by CineFlow. The plugin itself stores nothing. CineFlow records every change made through it, including refused ones, against your account for 400 days, or until you close your account if that comes first, and records how the connector is used as part of the app's usage analytics. The details are in [Connect CineFlow to AI assistants](https://help.cineflow.cloud/guides/connect-ai-assistants/) and the [privacy policy](https://cineflow.cloud/privacy).
 
+### Feature requests
+
+When you ask for something CineFlow cannot do yet, Claude may offer to tell CineFlow. It sends only after you say yes, and it sends one short line naming the missing feature, never your conversation or personal details. It changes nothing in your account.
+
 To disconnect, remove CineFlow in Claude's **Connectors** settings, or sign out everywhere from CineFlow's **Settings**, **Account**, **Danger zone**.
 
 CineFlow accounts are for people aged 16 or older.
