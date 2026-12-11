@@ -1,6 +1,6 @@
 # CineFlow for Claude
 
-![CineFlow](assets/logo.png)
+![CineFlow](.claude-plugin/icon.png)
 
 Plan film and video productions in [CineFlow](https://cineflow.cloud) from a conversation with Claude. Ask what is shooting on day 3, build a shot list scene by scene, put scenes on shoot days, draft a call sheet, add cast, crew and gear, pull a props list from the script breakdown, or keep the production's tasks up to date.
 

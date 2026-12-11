@@ -24,7 +24,7 @@
     "crew",
     "gear"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://help.cineflow.cloud/guides/connect-ai-assistants/",
   "supportUrl": "https://cineflow.cloud/support",
   "privacyPolicyUrl": "https://cineflow.cloud/privacy",
